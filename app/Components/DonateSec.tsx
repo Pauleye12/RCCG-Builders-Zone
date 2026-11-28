@@ -1,33 +1,30 @@
 import React from "react";
 import { useState } from "react";
 
-// shared look for the buttons
-
 const DonateSec: React.FC = () => {
-  const buttonStyle =
-    "text-black text-sm md:text-lg mt-6 border-2 rounded-2xl px-3 py-1 ml-5 cursor-pointer bg-white";
+  "text-black text-sm md:text-lg mt-6 border-2 rounded-2xl px-3 py-1 ml-5 cursor-pointer bg-white";
 
   return (
     <section className="relative border-2 pt-8 border-cyan-100 w-full bg-white pb-50">
-      {/* red bg behind content (decorative only) */}
-      <div className="absolute inset-x-0 bottom-0 top-[45px] bg-linear-to-b from-[#c40000] to-[#990000] mt-9 " />
+      {/* red bg behind content */}
+      <div className="absolute inset-x-0 bottom-0 top-11.25 bg-linear-to-b from-[#c40000] to-[#990000] mt-9 " />
 
-      {/* content in normal flow, sits above the red layer */}
-      <div className="relative mx-auto max-w-[1400px] px-4 pt-1">
+      {/* color sits above the red layer */}
+      <div className="relative mx-auto max-w-350 px-4 pt-1">
         <div className="rounded-2xl bg-[#fce8ea] px-8 pb-24 pt-6 md:px-12">
           <h2 className="text-3xl font-extrabold leading-none tracking-tight text-black md:text-4xl pb-3">
             Give to Celebration Church
           </h2>
-          <p className="text-black tracking-tight leading-normal text-sm max-w-[350px] ">
+          <p className="text-black tracking-tight leading-normal text-sm max-w-87.5 ">
             Your generosity keeps blessing lives, thank you for giving.
           </p>
 
-          <div className="flex mt-5 ml-[-20px]">
+          <div className="flex mt-5 ">
             <button className="text-black text-sm uppercase md:text-sm mt-6 border-0 rounded-2xl px-3 py-1 ml-5 cursor-pointer bg-white transition duration-300 hover:bg-red-400">
               give now
             </button>
 
-            <button className="text-black text-sm  uppercase md:text-sm mt-6 border-0 rounded-2xl px-5 py-1 ml-5 cursor-pointer bg-white transition duration-300 hover:bg-red-400 ml-[10px]">
+            <button className="text-black text-sm  uppercase md:text-sm mt-6 border-0 rounded-2xl px-5 py-1 cursor-pointer bg-white transition duration-300 hover:bg-red-400 ml-2.5">
               Building Project
             </button>
           </div>
@@ -38,7 +35,7 @@ const DonateSec: React.FC = () => {
             Join our mailing list
           </p>
 
-          <p className="w-full mx-auto my-7 md:w-[450px] text-sm text-center">
+          <p className="w-full mx-auto my-7 md:w-112.5 text-sm text-center">
             We promise not to spam you, but send you edifying and amazing
             content regularly from RCCG builders regularly
           </p>
