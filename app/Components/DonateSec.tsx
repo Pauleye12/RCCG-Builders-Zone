@@ -19,12 +19,12 @@ const DonateSec: React.FC = () => {
             Your generosity keeps blessing lives, thank you for giving.
           </p>
 
-          <div className="flex mt-5 ">
-            <button className="text-black text-sm uppercase md:text-sm mt-6 border-0 rounded-2xl px-3 py-1 ml-5 cursor-pointer bg-white transition duration-300 hover:bg-red-400">
+          <div className="flex mt-5">
+            <button className="text-black text-sm uppercase md:text-sm mt-6  border-0 rounded-2xl px-3 py-1 cursor-pointer bg-white transition duration-300 hover:bg-red-400 hover:text-white">
               give now
             </button>
 
-            <button className="text-black text-sm  uppercase md:text-sm mt-6 border-0 rounded-2xl px-5 py-1 cursor-pointer bg-white transition duration-300 hover:bg-red-400 ml-2.5">
+            <button className="text-black text-sm  uppercase md:text-sm mt-6 border-0 rounded-2xl px-5 py-1 cursor-pointer bg-white transition duration-300 hover:bg-red-400 hover:text-white ml-2.5">
               Building Project
             </button>
           </div>
@@ -43,11 +43,11 @@ const DonateSec: React.FC = () => {
           <input
             type="text"
             placeholder="Email"
-            className="text-black font-semibold bg-white items-center
-               block mx-auto pl-2 pr-25 py-1 mt-28 border-0 rounded-sm "
+            className="text-black text-sm font-semibold bg-white items-center
+               block mx-auto pl-2 pr-38 py-2 mt-28 border-0 rounded-md md:pr-124 "
           />
 
-          <button className="text-red-500 bg-white items-center block mx-auto mt-8 px-30 py-1 border-0 rounded-sm cursor-pointer transition duration-300 hover:bg-red-400 hover:text-white">
+          <button className="text-black text-sm font-semibold bg-white items-center block mx-auto mt-8 px-35 md:px-78 py-2 border-0 rounded-md cursor-pointer transition duration-300 hover:bg-red-400 hover:text-white">
             Submit
           </button>
         </div>
