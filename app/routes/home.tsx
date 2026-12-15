@@ -10,6 +10,7 @@ import CatchUp from "~/Components/CatchUp";
 import Articles from "~/Components/Articles";
 import Story from "~/Components/Story";
 import DonateSec from "~/Components/DonateSec";
+import ContactUs from "~/Components/ContactUs";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -32,6 +33,7 @@ export default function Home() {
       <Articles />
       <Story />
       <DonateSec />
+      <ContactUs />
     </div>
   );
 }
