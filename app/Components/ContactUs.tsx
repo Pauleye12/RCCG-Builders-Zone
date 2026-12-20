@@ -1,8 +1,8 @@
 const ContactUs: React.FC = () => {
   return (
-    <footer className="bg-linear-to-r from-[#111e70] via-[#064b8b] to-[#0076a5] px-6 py-35 text-white md:px-10 w-full">
+    <section className="bg-linear-to-r from-[#111e70] via-[#064b8b] to-[#0076a5] px-6 py-35 text-white md:px-10 w-full">
       <div className="mx-auto max-w-[2000px]">
-        <div className="lg:ml-6 grid gap-12 sm:grid-cols-2 lg:grid-cols-4 md:ml-6 md:gap-x-90 lg:gap-60">
+        <div className="lg:ml-6 grid gap-12 sm:grid-cols-2 lg:grid-cols-4 md:ml-6 md:gap-x-90 md:gap-y-30 lg:gap-60">
           <div>
             <img
               src="/logo.png"
@@ -10,12 +10,14 @@ const ContactUs: React.FC = () => {
               className="h-20 w-auto"
             />
 
-            <p className="mt-8 text-sm">...Making Greatness Common</p>
+            <p className="mt-8 text-sm md:text-[16px]">
+              ...Making Greatness Common
+            </p>
 
             <div className="mt-8 space-y-5 text-sm">
               <a
                 href="mailto:info@elevationng.org"
-                className="flex items-center gap-4 hover:text-white/75 text-sm"
+                className="flex items-center gap-4 hover:text-white/75 text-sm md:text-[16px]"
               >
                 <span aria-hidden="true">✉</span>
                 Contact Us
@@ -23,7 +25,7 @@ const ContactUs: React.FC = () => {
 
               <a
                 href=""
-                className="flex items-start gap-4 hover:text-white/75 text-sm"
+                className="flex items-start gap-4 hover:text-white/75 text-sm md:text-[16px]"
               >
                 <span aria-hidden="true">⌖</span>
                 <span>
@@ -37,7 +39,7 @@ const ContactUs: React.FC = () => {
 
           <div>
             <h2 className="text-lg font-semibold">Quick Links</h2>
-            <ul className="mt-8 space-y-5 text-sm text-white/80">
+            <ul className="mt-8 space-y-5 text-sm md:text-[16px] text-white/80">
               <li>
                 <a href="#" className="hover:text-white">
                   Who We Are
@@ -73,7 +75,7 @@ const ContactUs: React.FC = () => {
 
           <div>
             <h2 className="text-lg font-semibold">Service Times</h2>
-            <ul className="mt-8 space-y-5 text-sm text-white/80">
+            <ul className="mt-8 space-y-5 text-sm md:text-[16px] text-white/80">
               <li>Sundays: 7AM, 9AM &amp; 11:30AM</li>
               <li>Wednesdays: 6:30PM</li>
             </ul>
@@ -81,7 +83,7 @@ const ContactUs: React.FC = () => {
 
           <div>
             <h2 className="text-lg font-semibold">Media</h2>
-            <ul className="mt-8 space-y-5 text-sm text-white/80">
+            <ul className="mt-8 space-y-5 text-sm md:text-[16px] text-white/80">
               <li>
                 <a href="#" className="hover:text-white">
                   Watch Live
@@ -163,7 +165,7 @@ const ContactUs: React.FC = () => {
           </div>
         </div>
       </div>
-    </footer>
+    </section>
   );
 };
 

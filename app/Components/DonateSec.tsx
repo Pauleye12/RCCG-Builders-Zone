@@ -20,11 +20,11 @@ const DonateSec: React.FC = () => {
           </p>
 
           <div className="flex mt-5">
-            <button className="text-black text-[12px] uppercase md:text-sm mt-6  border-0 rounded-2xl px-3 py-1 cursor-pointer bg-white transition duration-300 hover:bg-red-400 hover:text-white">
-              give now
+            <button className="text-black text-[13px] md:text-[18px] mt-6  border-0 rounded-2xl px-3 py-1 cursor-pointer bg-white transition duration-300 hover:bg-red-500 hover:text-white">
+              Give Now
             </button>
 
-            <button className="text-black text-[12px]  uppercase md:text-sm mt-6 border-0 rounded-2xl px-5 py-1 cursor-pointer bg-white transition duration-300 hover:bg-red-400 hover:text-white ml-2.5">
+            <button className="text-black text-[13px] md:text-[18px] mt-6 border-0 rounded-2xl px-5 py-1 cursor-pointer bg-white transition duration-300 hover:bg-red-500 hover:text-white ml-2.5">
               Building Project
             </button>
           </div>
