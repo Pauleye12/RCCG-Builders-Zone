@@ -33,12 +33,12 @@ const Community: React.FC = () => {
           </span>
         </div>
 
-        <h1 className="text-2xl font-black leading-[1.05] tracking-tight text-black sm:text-4xl lg:text-6xl">
+        <h1 className="text-2xl font-black leading-[1.05] tracking-tight text-black sm:text-4xl lg:text-6xl capitalize">
           {/* We do community differently
           <br />
-          at <span className="text-[#ed4655]">Celebration Church</span> */}
+          at <span className="text-[#de0606]">Celebration Church</span> */}
           We have a department for{" "}
-          <span className="text-[#ed4655]">Everyone</span>
+          <span className="text-[#de0606]">Everyone</span>
         </h1>
 
         <p className="mt-6 text-[12px] text-gray-500 md:text-base lg:text-xl">
@@ -62,7 +62,7 @@ const Community: React.FC = () => {
             {/* Title */}
             <a
               href="#"
-              className="mt-4 inline-flex items-center gap-2 text-xl font-bold text-black transition-colors hover:text-[#ed4655]"
+              className="mt-4 inline-flex items-center gap-2 text-xl font-bold text-black transition-colors hover:text-[#de0606]"
             >
               {item.title}
               <span className="text-2xl">→</span>

@@ -18,7 +18,7 @@ const LeadPastor: React.FC = () => {
           {/* Logo */}
 
           {/* Heading */}
-          <h2 className="lg:mb-6 mb-3  text-2xl font-extrabold uppercase text-[#FF5A5F] tracking-[3px] sm:text-4xl">
+          <h2 className="lg:mb-6 mb-3  text-2xl font-extrabold uppercase text-[#de0606] tracking-[3px] sm:text-4xl">
             Our Lead Pastor
           </h2>
 

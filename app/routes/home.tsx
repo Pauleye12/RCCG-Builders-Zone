@@ -7,7 +7,10 @@ import LearnMore from "~/Components/CSR";
 import LeadPastor from "~/Components/LeadPastor";
 import Community from "~/Components/Community";
 import CatchUp from "~/Components/CatchUp";
-import CatchUp2 from "~/Components/CatchUp2";
+import Articles from "~/Components/Articles";
+import Story from "~/Components/Story";
+import DonateSec from "~/Components/DonateSec";
+import ContactUs from "~/Components/ContactUs";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -22,11 +25,16 @@ export default function Home() {
       <Navbar />
       <Hero />
       <Welcome />
+      <LeadPastor />
       <AboutUs />
       <LearnMore />
-      <LeadPastor />
+
       <Community />
-      <CatchUp2 />
+      <CatchUp />
+      <Articles />
+      <Story />
+      <DonateSec />
+      {/* <ContactUs /> */}
     </div>
   );
 }

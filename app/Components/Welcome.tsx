@@ -2,7 +2,7 @@ import React from "react";
 
 const Welcome: React.FC = () => {
   return (
-    <section className="w-full min-w-0 bg-white px-6 py-10  md:px-20 md:py-20 flex justify-center items-center ">
+    <section className="w-full min-w-0 bg-white px-6 py-10  md:px-20 md:py-20 flex justify-center            items-center ">
       <div className="w-full max-w-300 ">
         <div className="grid w-full grid-cols-1  gap-10 md:grid-cols-2 md:gap-0">
           {/* Left column */}

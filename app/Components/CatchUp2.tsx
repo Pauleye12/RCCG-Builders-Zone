@@ -33,7 +33,7 @@ const CatchUp2: React.FC = () => {
 
             <a
               href="#sermons"
-              className="mt-6 inline-flex items-center justify-center rounded-full bg-red-500 px-6 py-3 text-xs font-bold tracking-wider text-white uppercase shadow-md shadow-[#006ca5]/20 transition-all duration-200 hover:scale-105 hover:bg-[#FF5A5F] hover:shadow-[#FF5A5F]/25 active:scale-95"
+              className="mt-6 inline-flex items-center justify-center rounded-full bg-red-500 px-6 py-3 text-xs font-bold tracking-wider text-white uppercase shadow-md shadow-[#006ca5]/20 transition-all duration-200 hover:scale-105 hover:bg-[#de0606] hover:shadow-[#de0606]/25 active:scale-95"
             >
               See the Services
             </a>
@@ -92,7 +92,7 @@ const CatchUp2: React.FC = () => {
                 key={item}
                 className="flex items-center gap-2.5 text-sm font-medium text-[#1A1A1A] sm:text-base"
               >
-                <span className="font-bold text-[#FF5A5F]" aria-hidden="true">
+                <span className="font-bold text-[#de0606]" aria-hidden="true">
                   ↗
                 </span>
                 <span>{item}</span>

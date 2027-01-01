@@ -108,7 +108,7 @@ const CSR: React.FC = () => {
         <div className="absolute inset-x-6 top-1/2 z-20 flex -translate-y-1/2 justify-between ">
           <button
             onClick={prevSlide}
-            className="rounded-full bg-[#FF5A5F] w-12 h-12 cursor-pointer flex justify-center items-center "
+            className="rounded-full bg-[#de0606] w-12 h-12 cursor-pointer flex justify-center items-center "
             aria-label="Previous slide"
           >
             ←
@@ -116,7 +116,7 @@ const CSR: React.FC = () => {
 
           <button
             onClick={nextSlide}
-            className="rounded-full bg-[#FF5A5F] w-12 h-12 cursor-pointer justify-center items-center "
+            className="rounded-full bg-[#de0606] w-12 h-12 cursor-pointer justify-center items-center "
             aria-label="Next slide"
           >
             →
