@@ -57,7 +57,7 @@ const Navbar: React.FC = () => {
             <span className="font-extrabold tracking-wider text-xs sm:text-sm uppercase text-white group-hover:text-neutral-200 transition-colors">
               RCCG BUILDERS
             </span>
-            <span className="text-[9px] sm:text-[10px] tracking-widest text-[#FF5A5F] uppercase font-bold">
+            <span className="text-[9px] sm:text-[10px] tracking-widest text-[#de0606] uppercase font-bold">
               ZONE
             </span>
           </div>
@@ -80,7 +80,7 @@ const Navbar: React.FC = () => {
         <div className="hidden md:flex items-center shrink-0 z-10">
           <a
             href="#watch-live"
-            className="inline-flex items-center gap-2 px-4 sm:px-5 py-2 rounded-full bg-[#FF5A5F] hover:bg-[#e44d52] text-white text-xs font-extrabold tracking-wider uppercase transition-all duration-200 shadow-md shadow-[#FF5A5F]/25 hover:scale-105 active:scale-95 cursor-pointer"
+            className="inline-flex items-center gap-2 px-4 sm:px-5 py-2 rounded-full bg-[#de0606] hover:bg-[#e44d52] text-white text-xs font-extrabold tracking-wider uppercase transition-all duration-200 shadow-md shadow-[#de0606]/25 hover:scale-105 active:scale-95 cursor-pointer"
           >
             <span className="relative flex h-2 w-2">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span>
@@ -94,7 +94,7 @@ const Navbar: React.FC = () => {
         <div className="flex items-center gap-3 md:hidden z-10">
           <a
             href="#watch-live"
-            className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#FF5A5F] text-white text-[11px] font-bold tracking-wider uppercase shadow-sm"
+            className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#de0606] text-white text-[11px] font-bold tracking-wider uppercase shadow-sm"
           >
             <span className="relative flex h-1.5 w-1.5">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span>
@@ -138,7 +138,7 @@ const Navbar: React.FC = () => {
         <div className="fixed inset-0 z-50 bg-black/95 backdrop-blur-2xl flex flex-col justify-center items-center gap-7 text-base font-bold uppercase tracking-widest text-neutral-200 md:hidden animate-in fade-in duration-200">
           <button
             onClick={() => setIsMobileMenuOpen(false)}
-            className="absolute top-6 right-6 p-2 text-white hover:text-[#FF5A5F] transition-colors cursor-pointer"
+            className="absolute top-6 right-6 p-2 text-white hover:text-[#de0606] transition-colors cursor-pointer"
             aria-label="Close menu"
           >
             <svg
@@ -161,7 +161,7 @@ const Navbar: React.FC = () => {
               key={link.label}
               href={link.href}
               onClick={() => setIsMobileMenuOpen(false)}
-              className="hover:text-[#FF5A5F] transition-colors"
+              className="hover:text-[#de0606] transition-colors"
             >
               {link.label}
             </a>
@@ -171,7 +171,7 @@ const Navbar: React.FC = () => {
           <a
             href="#watch-live"
             onClick={() => setIsMobileMenuOpen(false)}
-            className="mt-2 inline-flex items-center gap-2 px-8 py-3 rounded-full bg-[#FF5A5F] text-white text-sm font-extrabold tracking-widest hover:bg-[#e44d52] transition-all shadow-lg shadow-[#FF5A5F]/30"
+            className="mt-2 inline-flex items-center gap-2 px-8 py-3 rounded-full bg-[#de0606] text-white text-sm font-extrabold tracking-widest hover:bg-[#e44d52] transition-all shadow-lg shadow-[#de0606]/30"
           >
             <span className="relative flex h-2.5 w-2.5">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-white opacity-75"></span>

@@ -25,15 +25,16 @@ export default function Home() {
       <Navbar />
       <Hero />
       <Welcome />
+      <LeadPastor />
       <AboutUs />
       <LearnMore />
-      <LeadPastor />
+
       <Community />
       <CatchUp />
       <Articles />
       <Story />
       <DonateSec />
-      <ContactUs />
+      {/* <ContactUs /> */}
     </div>
   );
 }

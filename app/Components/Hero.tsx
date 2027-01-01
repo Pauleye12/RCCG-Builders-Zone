@@ -133,7 +133,7 @@ const Hero: React.FC = () => {
               {/* Main Heading */}
               <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-white uppercase leading-[1.12] drop-shadow-lg">
                 {slide.title}{" "}
-                <span className="text-[#FF5A5F] block sm:inline">
+                <span className="text-[#de0606] block sm:inline">
                   {slide.highlight}
                 </span>
               </h1>
